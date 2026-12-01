@@ -6,4 +6,5 @@ for (let i = 1; i <= 12; i++) {
 }
 if (mysteryNumber===5) {
 	console.log("Woo!");}
+else {console.log(“You lose”);}
 
